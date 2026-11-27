@@ -1,0 +1,6 @@
+@Sql_bankAPI7_HostAddress = http://localhost:5244
+
+GET {{Sql_bankAPI7_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

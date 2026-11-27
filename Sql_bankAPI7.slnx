@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Sql_bankAPI7.Tests/Sql_bankAPI7.Tests.csproj" Id="3eb4b4b9-fc4f-4022-a6e0-91f75df4431b" />
+  <Project Path="Sql_bankAPI7/Sql_bankAPI7.csproj" />
+</Solution>

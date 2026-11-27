@@ -55,9 +55,15 @@ namespace Sql_bankAPI7.Controllers
         [HttpGet("users/{id}")]
         public async Task<IActionResult> GetUser(int id)
         {
-            //var user = _context.Users.FirstOrDefault(u => u.Id == id);
-            var user = await _mediator.Send(new GetUserByIdQurey { UserId = id });
-            return Ok(user);
+            try
+            {
+                var user = await _mediator.Send(new GetUserByIdQurey { UserId = id });
+                return Ok(user);
+            }
+            catch (KeyNotFoundException ex)
+            {
+                return NotFound(new { message = ex.Message });
+            }
         }
         [HttpDelete("users/{id}")]
         public async Task<IActionResult> DeleteUser(int id)
